@@ -13,7 +13,7 @@
 </div>
 
 <div align="center">
-  <img src="./profile/assets/certificates-banner.svg" width="100%" alt="Top 30 Certificate of Achievement — Team IUH 18ATT" />
+  <img src="./profile/assets/top30-banner.svg" width="100%" alt="Top 30 Certificate of Achievement" />
 </div>
 
 <br/>
