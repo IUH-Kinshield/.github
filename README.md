@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./profile/assets/hero-banner.svg" width="100%" alt="KinShield — Khiên Gia Đình · Xuân An Khang · MoMo TechDay 2026 Top 30" />
+<img src="./profile/assets/hero-tet-banner.svg" width="100%" alt="KinShield — Khiên Gia Đình · Xuân An Khang · MoMo TechDay 2026 Top 30" />
 
 <br/>
 
