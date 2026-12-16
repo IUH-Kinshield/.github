@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 164" width="1200" height="164" role="img" aria-label="KinShield — Chúc Mọi Nhà Xuân Bình An">
+  <defs>
+    <linearGradient id="footTetBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFDF7"/>
+      <stop offset="50%" stop-color="#FFF2F6"/>
+      <stop offset="100%" stop-color="#FEF3C7"/>
+    </linearGradient>
+    <linearGradient id="waveTetBack" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F59E0B" stop-opacity="0.48"/>
+      <stop offset="50%" stop-color="#F472B6" stop-opacity="0.52"/>
+      <stop offset="100%" stop-color="#F59E0B" stop-opacity="0.48"/>
+    </linearGradient>
+    <linearGradient id="waveTetFront" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#BE123C" stop-opacity="0.92"/>
+      <stop offset="50%" stop-color="#D82D8B" stop-opacity="0.92"/>
+      <stop offset="100%" stop-color="#DC143C" stop-opacity="0.92"/>
+    </linearGradient>
+    <linearGradient id="footTetBorder" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#E11D48" stop-opacity="0.78"/>
+      <stop offset="50%" stop-color="#F59E0B" stop-opacity="0.88"/>
+      <stop offset="100%" stop-color="#D82D8B" stop-opacity="0.78"/>
+    </linearGradient>
+    <clipPath id="footTetClip">
+      <rect x="2" y="2" width="1196" height="160" rx="22"/>
+    </clipPath>
+
+    <g id="fMai">
+      <ellipse cx="0" cy="-5.5" rx="3.2" ry="4.8" fill="#FACC15"/>
+      <ellipse cx="5.2" cy="-1.7" rx="3.2" ry="4.8" fill="#FDE047" transform="rotate(72 5.2 -1.7)"/>
+      <ellipse cx="3.2" cy="4.4" rx="3.2" ry="4.8" fill="#FACC15" transform="rotate(144 3.2 4.4)"/>
+      <ellipse cx="-3.2" cy="4.4" rx="3.2" ry="4.8" fill="#FDE047" transform="rotate(216 -3.2 4.4)"/>
+      <ellipse cx="-5.2" cy="-1.7" rx="3.2" ry="4.8" fill="#FACC15" transform="rotate(288 -5.2 -1.7)"/>
+      <circle cx="0" cy="0" r="2.2" fill="#D97706"/>
+    </g>
+    <g id="fDao">
+      <ellipse cx="0" cy="-5.5" rx="3.2" ry="4.8" fill="#F472B6"/>
+      <ellipse cx="5.2" cy="-1.7" rx="3.2" ry="4.8" fill="#F9A8D4" transform="rotate(72 5.2 -1.7)"/>
+      <ellipse cx="3.2" cy="4.4" rx="3.2" ry="4.8" fill="#F472B6" transform="rotate(144 3.2 4.4)"/>
+      <ellipse cx="-3.2" cy="4.4" rx="3.2" ry="4.8" fill="#F9A8D4" transform="rotate(216 -3.2 4.4)"/>
+      <ellipse cx="-5.2" cy="-1.7" rx="3.2" ry="4.8" fill="#F472B6" transform="rotate(288 -5.2 -1.7)"/>
+      <circle cx="0" cy="0" r="2.2" fill="#BE185D"/>
+    </g>
+
+    <style>
+      .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', Arial, sans-serif; }
+      .mono { font-family: 'Cascadia Code', 'JetBrains Mono', Consolas, monospace; }
+
+      @keyframes waveSlideA {
+        0% { transform: translateX(0px); }
+        100% { transform: translateX(-600px); }
+      }
+      @keyframes waveSlideB {
+        0% { transform: translateX(-600px); }
+        100% { transform: translateX(0px); }
+      }
+      @keyframes petalFloatUp {
+        0% { transform: translateY(18px) rotate(0deg); opacity: 0; }
+        35% { opacity: 0.9; }
+        100% { transform: translateY(-48px) rotate(140deg); opacity: 0; }
+      }
+      .w-a { animation: waveSlideA 11s linear infinite; }
+      .w-b { animation: waveSlideB 15s linear infinite; }
+      .p1 { animation: petalFloatUp 4.5s ease-in-out infinite; }
+      .p2 { animation: petalFloatUp 5.4s ease-in-out 1.4s infinite; }
+      .p3 { animation: petalFloatUp 4.9s ease-in-out 2.6s infinite; }
+      .p4 { animation: petalFloatUp 5.7s ease-in-out 0.8s infinite; }
+    </style>
+  </defs>
+
+  <g clip-path="url(#footTetClip)">
+    <rect x="0" y="0" width="1200" height="164" fill="url(#footTetBg)"/>
+
+    <!-- Corner Blossom Sprays -->
+    <use href="#fDao" transform="translate(56, 38) scale(1.25)"/>
+    <use href="#fMai" transform="translate(96, 62) scale(0.95)"/>
+    <use href="#fMai" transform="translate(1144, 38) scale(1.25)"/>
+    <use href="#fDao" transform="translate(1104, 62) scale(0.95)"/>
+
+    <!-- Parallax Animated Golden-Pink Wave Layer Back -->
+    <g class="w-b">
+      <path d="M0 102 Q150 70 300 102 T600 102 T900 102 T1200 102 T1500 102 T1800 102 L1800 168 L0 168 Z" fill="url(#waveTetBack)"/>
+    </g>
+
+    <!-- Parallax Animated Festive Crimson-Magenta Wave Layer Front -->
+    <g class="w-a">
+      <path d="M0 116 Q150 88 300 116 T600 116 T900 116 T1200 116 T1500 116 T1800 116 L1800 168 L0 168 Z" fill="url(#waveTetFront)"/>
+    </g>
+
+    <!-- Floating Golden Sparkles & Blossom Petals -->
+    <ellipse class="p1" cx="190" cy="110" rx="5" ry="2.8" fill="#F472B6"/>
+    <ellipse class="p2" cx="370" cy="122" rx="4.5" ry="2.6" fill="#FACC15"/>
+    <ellipse class="p3" cx="835" cy="116" rx="5" ry="2.8" fill="#FDE047"/>
+    <ellipse class="p4" cx="1025" cy="122" rx="4.5" ry="2.6" fill="#F472B6"/>
+
+    <!-- Center Festive Typography -->
+    <text x="600" y="46" text-anchor="middle" class="sans" font-size="22.5" font-weight="900" fill="#9F1239" letter-spacing="0.2">
+      KinShield — Khiên Gia Đình · Chúc Mọi Nhà Xuân Bình An
+    </text>
+    <text x="600" y="75" text-anchor="middle" class="sans" font-size="14.5" font-weight="700" fill="#B45309">
+      “Bảo vệ Cha Mẹ bằng AI · Giữ trọn sự riêng tư bằng tình thân”
+    </text>
+    <text x="600" y="140" text-anchor="middle" class="mono" font-size="11.5" font-weight="800" fill="#FEF9C3" letter-spacing="1.2">
+      TEAM IUH 18ATT  ·  INDUSTRIAL UNIVERSITY OF HO CHI MINH CITY  ·  MOMO TECHDAY 2026
+    </text>
+  </g>
+
+  <rect x="2" y="2" width="1196" height="160" rx="22" fill="none" stroke="url(#footTetBorder)" stroke-width="2.2"/>
+</svg>

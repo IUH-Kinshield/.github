@@ -1,0 +1,187 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 332" width="1200" height="332" role="img" aria-label="KinShield 100-Case Vietnamese Anti-Scam Benchmark Telemetry">
+  <defs>
+    <linearGradient id="bmTetBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFDF8"/>
+      <stop offset="55%" stop-color="#FFF8F0"/>
+      <stop offset="100%" stop-color="#FFF3F7"/>
+    </linearGradient>
+    <linearGradient id="bmTetBorder" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#E11D48" stop-opacity="0.72"/>
+      <stop offset="50%" stop-color="#F59E0B" stop-opacity="0.82"/>
+      <stop offset="100%" stop-color="#D82D8B" stop-opacity="0.72"/>
+    </linearGradient>
+    <linearGradient id="barCrimson" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#BE123C"/>
+      <stop offset="100%" stop-color="#F43F5E"/>
+    </linearGradient>
+    <linearGradient id="barGold" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#D97706"/>
+      <stop offset="100%" stop-color="#FBBF24"/>
+    </linearGradient>
+    <linearGradient id="barJade" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#059669"/>
+      <stop offset="100%" stop-color="#34D399"/>
+    </linearGradient>
+    <linearGradient id="barBlossom" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#B91C66"/>
+      <stop offset="100%" stop-color="#F472B6"/>
+    </linearGradient>
+    <linearGradient id="shineWhite" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="bmTetClip">
+      <rect x="2" y="2" width="1196" height="328" rx="22"/>
+    </clipPath>
+    <style>
+      .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', Arial, sans-serif; }
+      .mono { font-family: 'Cascadia Code', 'JetBrains Mono', Consolas, monospace; }
+
+      @keyframes breatheRing {
+        0%, 100% { stroke-opacity: 0.88; }
+        50% { stroke-opacity: 1; }
+      }
+      @keyframes orbitSpin {
+        from { transform: rotate(0deg); }
+        to { transform: rotate(360deg); }
+      }
+      @keyframes shineSweep {
+        0% { transform: translateX(-140px); }
+        100% { transform: translateX(680px); }
+      }
+      .g-ring { animation: breatheRing 2.8s ease-in-out infinite; }
+      .g-orbit { animation: orbitSpin 6s linear infinite; }
+      .g-orbit-slow { animation: orbitSpin 8s linear infinite; }
+      .shine { animation: shineSweep 3.8s ease-in-out infinite; }
+    </style>
+  </defs>
+
+  <g clip-path="url(#bmTetClip)">
+    <rect x="0" y="0" width="1200" height="332" fill="url(#bmTetBg)"/>
+
+    <!-- Header -->
+    <text x="32" y="38" class="mono" font-size="11.5" font-weight="800" fill="#B45309" letter-spacing="1.5">REAL-WORLD VIETNAMESE ANTI-SCAM BENCHMARK</text>
+    <text x="32" y="61" class="sans" font-size="20.5" font-weight="900" fill="#3B0A20">Kết quả kiểm thử 100 kịch bản lừa đảo thực tế (6 Suites)</text>
+
+    <rect x="846" y="24" width="322" height="32" rx="16" fill="#FEF3C7" stroke="#F59E0B" stroke-opacity="0.6" stroke-width="1.2"/>
+    <text x="1007" y="44" text-anchor="middle" class="mono" font-size="11" font-weight="800" fill="#92400E">65 SCAM · 35 HARD-NEGATIVE · 0 ERRORS</text>
+
+    <!-- LEFT 2x2 RADIAL GAUGES -->
+    <!-- Gauge 1: Overall Accuracy 95.0% -->
+    <g transform="translate(32, 82)">
+      <rect width="212" height="106" rx="15" fill="#FFFFFF" stroke="#F472B6" stroke-opacity="0.55" stroke-width="1.3"/>
+      <g transform="translate(54, 53)">
+        <circle r="38" fill="none" stroke="#FFE4EC" stroke-width="7.5"/>
+        <circle class="g-ring" r="38" fill="none" stroke="url(#barCrimson)" stroke-width="7.5" stroke-linecap="round"
+                stroke-dasharray="226.8 12" transform="rotate(-90)"/>
+        <g class="g-orbit"><circle cx="0" cy="-38" r="4" fill="#F59E0B" stroke="#FFFFFF" stroke-width="1.5"/></g>
+        <text y="5" text-anchor="middle" class="sans" font-size="16" font-weight="900" fill="#9F1239">95.0%</text>
+      </g>
+      <text x="106" y="38" class="mono" font-size="10.5" font-weight="800" fill="#BE123C">ACCURACY</text>
+      <text x="106" y="60" class="sans" font-size="15.5" font-weight="900" fill="#3B0A20">95 / 100</text>
+      <text x="106" y="80" class="sans" font-size="11.5" font-weight="600" fill="#7A3550">All 6 Suites</text>
+    </g>
+
+    <!-- Gauge 2: Overall F1-Score 96.12% -->
+    <g transform="translate(260, 82)">
+      <rect width="212" height="106" rx="15" fill="#FFFFFF" stroke="#F59E0B" stroke-opacity="0.58" stroke-width="1.3"/>
+      <g transform="translate(54, 53)">
+        <circle r="38" fill="none" stroke="#FEF3C7" stroke-width="7.5"/>
+        <circle class="g-ring" r="38" fill="none" stroke="url(#barGold)" stroke-width="7.5" stroke-linecap="round"
+                stroke-dasharray="229.5 9.3" transform="rotate(-90)"/>
+        <g class="g-orbit-slow"><circle cx="0" cy="-38" r="4" fill="#E11D48" stroke="#FFFFFF" stroke-width="1.5"/></g>
+        <text y="5" text-anchor="middle" class="sans" font-size="16" font-weight="900" fill="#B45309">96.1%</text>
+      </g>
+      <text x="106" y="38" class="mono" font-size="10.5" font-weight="800" fill="#B45309">F1-SCORE</text>
+      <text x="106" y="60" class="sans" font-size="15.5" font-weight="900" fill="#3B0A20">96.88%</text>
+      <text x="106" y="80" class="sans" font-size="11.5" font-weight="600" fill="#7A3550">Precision</text>
+    </g>
+
+    <!-- Gauge 3: Call Guardian 100% -->
+    <g transform="translate(32, 202)">
+      <rect width="212" height="106" rx="15" fill="#FFFFFF" stroke="#10B981" stroke-opacity="0.58" stroke-width="1.3"/>
+      <g transform="translate(54, 53)">
+        <circle r="38" fill="none" stroke="#D1FAE5" stroke-width="7.5"/>
+        <circle class="g-ring" r="38" fill="none" stroke="url(#barJade)" stroke-width="7.5" stroke-linecap="round"
+                stroke-dasharray="239 0" transform="rotate(-90)"/>
+        <g class="g-orbit"><circle cx="0" cy="-38" r="4" fill="#F59E0B" stroke="#FFFFFF" stroke-width="1.5"/></g>
+        <text y="5" text-anchor="middle" class="sans" font-size="16" font-weight="900" fill="#047857">100%</text>
+      </g>
+      <text x="106" y="38" class="mono" font-size="10.5" font-weight="800" fill="#047857">VOICE CALL</text>
+      <text x="106" y="60" class="sans" font-size="15.5" font-weight="900" fill="#3B0A20">32 / 32</text>
+      <text x="106" y="80" class="sans" font-size="11.5" font-weight="600" fill="#7A3550">0.0% FPR</text>
+    </g>
+
+    <!-- Gauge 4: Image Forensics 100% -->
+    <g transform="translate(260, 202)">
+      <rect width="212" height="106" rx="15" fill="#FFFFFF" stroke="#EC4899" stroke-opacity="0.55" stroke-width="1.3"/>
+      <g transform="translate(54, 53)">
+        <circle r="38" fill="none" stroke="#FCE7F3" stroke-width="7.5"/>
+        <circle class="g-ring" r="38" fill="none" stroke="url(#barBlossom)" stroke-width="7.5" stroke-linecap="round"
+                stroke-dasharray="239 0" transform="rotate(-90)"/>
+        <g class="g-orbit-slow"><circle cx="0" cy="-38" r="4" fill="#FACC15" stroke="#FFFFFF" stroke-width="1.5"/></g>
+        <text y="5" text-anchor="middle" class="sans" font-size="16" font-weight="900" fill="#9D174D">100%</text>
+      </g>
+      <text x="106" y="38" class="mono" font-size="10.5" font-weight="800" fill="#9D174D">IMAGE X-RAY</text>
+      <text x="106" y="60" class="sans" font-size="15.5" font-weight="900" fill="#3B0A20">14 / 14</text>
+      <text x="106" y="80" class="sans" font-size="11.5" font-weight="600" fill="#7A3550">ELA / QR / OCR</text>
+    </g>
+
+    <!-- RIGHT PANEL: 6 BENCHMARK SUITES PROGRESS BARS -->
+    <g transform="translate(494, 82)">
+      <rect width="674" height="226" rx="16" fill="#FFFFFF" stroke="#F59E0B" stroke-opacity="0.45" stroke-width="1.3"/>
+
+      <!-- Row 1: 100% -->
+      <text x="20" y="28" class="sans" font-size="12.5" font-weight="700" fill="#3B0A20">L1 · Image Forensics (ELA Bill giả, VietQR PNG, OCR)</text>
+      <text x="654" y="28" text-anchor="end" class="mono" font-size="12" font-weight="800" fill="#047857">14/14 · 100.0%</text>
+      <rect x="20" y="36" width="634" height="8.5" rx="4.25" fill="#FDE8EE"/>
+      <rect x="20" y="36" width="634" height="8.5" rx="4.25" fill="url(#barJade)"/>
+
+      <!-- Row 2: 100% -->
+      <text x="20" y="63" class="sans" font-size="12.5" font-weight="700" fill="#3B0A20">L2 · Call Single-Turn (Giả Công an, Shipper, EVN, OTP)</text>
+      <text x="654" y="63" text-anchor="end" class="mono" font-size="12" font-weight="800" fill="#B45309">18/18 · 100.0%</text>
+      <rect x="20" y="71" width="634" height="8.5" rx="4.25" fill="#FEF3C7"/>
+      <rect x="20" y="71" width="634" height="8.5" rx="4.25" fill="url(#barGold)"/>
+
+      <!-- Row 3: 100% -->
+      <text x="20" y="98" class="sans" font-size="12.5" font-weight="700" fill="#3B0A20">L2 · Call Multi-Turn Escalation (Lịch sử hội thoại đa lượt)</text>
+      <text x="654" y="98" text-anchor="end" class="mono" font-size="12" font-weight="800" fill="#B45309">8/8 · 100.0%</text>
+      <rect x="20" y="106" width="634" height="8.5" rx="4.25" fill="#FEF3C7"/>
+      <rect x="20" y="106" width="634" height="8.5" rx="4.25" fill="url(#barGold)"/>
+
+      <!-- Row 4: 100% -->
+      <text x="20" y="133" class="sans" font-size="12.5" font-weight="700" fill="#3B0A20">L2 · Call Adversarial &amp; Dialect (Né từ khóa, không dấu STT)</text>
+      <text x="654" y="133" text-anchor="end" class="mono" font-size="12" font-weight="800" fill="#047857">6/6 · 100.0%</text>
+      <rect x="20" y="141" width="634" height="8.5" rx="4.25" fill="#D1FAE5"/>
+      <rect x="20" y="141" width="634" height="8.5" rx="4.25" fill="url(#barJade)"/>
+
+      <!-- Row 5: 91.2% -->
+      <text x="20" y="168" class="sans" font-size="12.5" font-weight="700" fill="#3B0A20">L1 · Zalo / SMS Text &amp; Link Phishing / VNeID .APK</text>
+      <text x="654" y="168" text-anchor="end" class="mono" font-size="12" font-weight="800" fill="#BE123C">31/34 · 91.2%</text>
+      <rect x="20" y="176" width="634" height="8.5" rx="4.25" fill="#FFE4EC"/>
+      <rect x="20" y="176" width="578" height="8.5" rx="4.25" fill="url(#barCrimson)"/>
+
+      <!-- Row 6: 90.0% -->
+      <text x="20" y="203" class="sans" font-size="12.5" font-weight="700" fill="#3B0A20">L1 · Adversarial Obfuscation, Emoji &amp; Hard-Negative VietQR</text>
+      <text x="654" y="203" text-anchor="end" class="mono" font-size="12" font-weight="800" fill="#9D174D">18/20 · 90.0%</text>
+      <rect x="20" y="211" width="634" height="8.5" rx="4.25" fill="#FCE7F3"/>
+      <rect x="20" y="211" width="570" height="8.5" rx="4.25" fill="url(#barBlossom)"/>
+
+      <!-- Animated specular sheen gliding across all bars -->
+      <clipPath id="barsClipTet">
+        <rect x="20" y="36" width="634" height="8.5" rx="4.25"/>
+        <rect x="20" y="71" width="634" height="8.5" rx="4.25"/>
+        <rect x="20" y="106" width="634" height="8.5" rx="4.25"/>
+        <rect x="20" y="141" width="634" height="8.5" rx="4.25"/>
+        <rect x="20" y="176" width="578" height="8.5" rx="4.25"/>
+        <rect x="20" y="211" width="570" height="8.5" rx="4.25"/>
+      </clipPath>
+      <g clip-path="url(#barsClipTet)">
+        <rect class="shine" x="0" y="30" width="120" height="200" fill="url(#shineWhite)"/>
+      </g>
+    </g>
+  </g>
+
+  <rect x="2" y="2" width="1196" height="328" rx="22" fill="none" stroke="url(#bmTetBorder)" stroke-width="2"/>
+</svg>

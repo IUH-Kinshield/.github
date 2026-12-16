@@ -1,0 +1,127 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 152" width="1200" height="152" role="img" aria-label="Bảng Vàng Khai Xuân — MoMo Tech Contest 2026 Top 30 Certificate of Achievement — Team IUH 18ATT">
+  <defs>
+    <linearGradient id="certTetBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFF9EB"/>
+      <stop offset="50%" stop-color="#FFF0F5"/>
+      <stop offset="100%" stop-color="#FEF3C7"/>
+    </linearGradient>
+    <linearGradient id="certTetBorder" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#DC143C"/>
+      <stop offset="50%" stop-color="#F59E0B"/>
+      <stop offset="100%" stop-color="#D82D8B"/>
+    </linearGradient>
+    <linearGradient id="top30TetGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#9F1239"/>
+      <stop offset="50%" stop-color="#D82D8B"/>
+      <stop offset="100%" stop-color="#B45309"/>
+    </linearGradient>
+    <linearGradient id="goldShimmer" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#FEF08A" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="redBadge" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E11D48"/>
+      <stop offset="100%" stop-color="#9F1239"/>
+    </linearGradient>
+    <clipPath id="certTetClip">
+      <rect x="2" y="2" width="1196" height="148" rx="20"/>
+    </clipPath>
+
+    <g id="miniMai">
+      <ellipse cx="0" cy="-5.5" rx="3.2" ry="4.8" fill="#FACC15"/>
+      <ellipse cx="5.2" cy="-1.7" rx="3.2" ry="4.8" fill="#FDE047" transform="rotate(72 5.2 -1.7)"/>
+      <ellipse cx="3.2" cy="4.4" rx="3.2" ry="4.8" fill="#FACC15" transform="rotate(144 3.2 4.4)"/>
+      <ellipse cx="-3.2" cy="4.4" rx="3.2" ry="4.8" fill="#FDE047" transform="rotate(216 -3.2 4.4)"/>
+      <ellipse cx="-5.2" cy="-1.7" rx="3.2" ry="4.8" fill="#FACC15" transform="rotate(288 -5.2 -1.7)"/>
+      <circle cx="0" cy="0" r="2.2" fill="#D97706"/>
+    </g>
+
+    <g id="miniDao">
+      <ellipse cx="0" cy="-5.5" rx="3.3" ry="4.8" fill="#F472B6"/>
+      <ellipse cx="5.2" cy="-1.7" rx="3.3" ry="4.8" fill="#F9A8D4" transform="rotate(72 5.2 -1.7)"/>
+      <ellipse cx="3.2" cy="4.4" rx="3.3" ry="4.8" fill="#F472B6" transform="rotate(144 3.2 4.4)"/>
+      <ellipse cx="-3.2" cy="4.4" rx="3.3" ry="4.8" fill="#F9A8D4" transform="rotate(216 -3.2 4.4)"/>
+      <ellipse cx="-5.2" cy="-1.7" rx="3.3" ry="4.8" fill="#F472B6" transform="rotate(288 -5.2 -1.7)"/>
+      <circle cx="0" cy="0" r="2.2" fill="#BE185D"/>
+    </g>
+
+    <style>
+      .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', Arial, sans-serif; }
+      .mono { font-family: 'Cascadia Code', 'JetBrains Mono', Consolas, monospace; }
+
+      @keyframes sparkle {
+        0%, 100% { opacity: 0.35; transform: scale(0.8); }
+        50% { opacity: 1; transform: scale(1.22); }
+      }
+      @keyframes ribbonSweep {
+        0% { transform: translateX(-280px) skewX(-20deg); }
+        100% { transform: translateX(1450px) skewX(-20deg); }
+      }
+      @keyframes floatBadge {
+        0%, 100% { transform: translateY(0px); }
+        50% { transform: translateY(-4px); }
+      }
+      .sp1 { animation: sparkle 2.6s ease-in-out infinite; transform-origin: center; transform-box: fill-box; }
+      .sp2 { animation: sparkle 3.2s ease-in-out 0.9s infinite; transform-origin: center; transform-box: fill-box; }
+      .sweep { animation: ribbonSweep 5.2s ease-in-out infinite; }
+      .trophy { animation: floatBadge 3.4s ease-in-out infinite; }
+    </style>
+  </defs>
+
+  <g clip-path="url(#certTetClip)">
+    <rect x="0" y="0" width="1200" height="152" fill="url(#certTetBg)"/>
+
+    <!-- Traditional Tết Ornamental Corner Motifs -->
+    <g fill="none" stroke="#D97706" stroke-opacity="0.35" stroke-width="1.5">
+      <path d="M18 42 L18 18 L42 18 M24 38 L24 24 L38 24"/>
+      <path d="M1182 42 L1182 18 L1158 18 M1176 38 L1176 24 L1162 24"/>
+      <path d="M18 110 L18 134 L42 134 M24 114 L24 128 L38 128"/>
+      <path d="M1182 110 L1182 134 L1158 134 M1176 114 L1176 128 L1162 128"/>
+    </g>
+
+    <!-- Diagonal Golden Sunlight Shimmer -->
+    <rect class="sweep" x="0" y="-20" width="220" height="195" fill="url(#goldShimmer)"/>
+
+    <!-- Blossom Accents -->
+    <use href="#miniMai" transform="translate(166, 36) scale(1.1)"/>
+    <use href="#miniDao" transform="translate(186, 114) scale(0.95)"/>
+    <use href="#miniDao" transform="translate(1030, 36) scale(1.1)"/>
+    <use href="#miniMai" transform="translate(1016, 116) scale(0.95)"/>
+
+    <!-- Golden Sparkles -->
+    <path class="sp1" d="M214 34 L216.5 40.5 L223 43 L216.5 45.5 L214 52 L211.5 45.5 L205 43 L211.5 40.5 Z" fill="#F59E0B"/>
+    <path class="sp2" d="M986 34 L988.5 40.5 L995 43 L988.5 45.5 L986 52 L983.5 45.5 L977 43 L983.5 40.5 Z" fill="#E11D48"/>
+
+    <!-- Left Festive Red Envelope / Trophy Seal -->
+    <g transform="translate(56, 38)">
+      <g class="trophy">
+        <rect width="74" height="74" rx="18" fill="url(#redBadge)" stroke="#FDE047" stroke-width="2"/>
+        <path d="M25 22 H49 V33 C49 41 44 46 37 46 C30 46 25 41 25 33 Z" fill="#FDE047" stroke="#FFFFFF" stroke-width="1.5"/>
+        <path d="M25 26 H19 C19 33 22 37 26 37 M49 26 H55 C55 33 52 37 48 37" fill="none" stroke="#FDE047" stroke-width="2" stroke-linecap="round"/>
+        <line x1="37" y1="46" x2="37" y2="54" stroke="#FEF08A" stroke-width="2.4"/>
+        <rect x="28" y="53" width="18" height="4.5" rx="2.2" fill="#FEF08A"/>
+      </g>
+    </g>
+
+    <!-- Center Official Award Headline -->
+    <text x="600" y="38" text-anchor="middle" class="mono" font-size="11.5" font-weight="800" fill="#B45309" letter-spacing="2.1">BẢNG VÀNG KHAI XUÂN  ·  MOMO TECH CONTEST 2026  ·  STUDENT TRACK</text>
+    <text x="600" y="84" text-anchor="middle" class="sans" font-size="35.5" font-weight="900" fill="url(#top30TetGrad)" letter-spacing="-0.4">Top 30 Certificate of Achievement · IUH 18ATT</text>
+
+    <!-- Clean Issuance Subtitle (no repeated member names) -->
+    <rect x="336" y="102" width="528" height="28" rx="14" fill="#FFFFFF" stroke="#F59E0B" stroke-opacity="0.5" stroke-width="1.2"/>
+    <text x="600" y="120" text-anchor="middle" class="mono" font-size="11.2" font-weight="800" fill="#9F1239" letter-spacing="0.8">ISSUED 15 DEC 2026 · HO CHI MINH CITY · SERIES TD26-AQSHVD</text>
+
+    <!-- Right Top 30 Gold-Crimson Seal -->
+    <g transform="translate(1070, 38)">
+      <g class="trophy">
+        <rect width="74" height="74" rx="18" fill="url(#redBadge)" stroke="#FDE047" stroke-width="2"/>
+        <text x="37" y="34" text-anchor="middle" class="sans" font-size="15.5" font-weight="900" fill="#FEF08A">TOP</text>
+        <text x="37" y="59" text-anchor="middle" class="sans" font-size="25" font-weight="900" fill="#FFFFFF">30</text>
+      </g>
+    </g>
+  </g>
+
+  <rect x="2" y="2" width="1196" height="148" rx="20" fill="none" stroke="url(#certTetBorder)" stroke-width="2.2"/>
+  <rect x="7" y="7" width="1186" height="138" rx="16" fill="none" stroke="#F59E0B" stroke-opacity="0.3" stroke-width="1"/>
+</svg>

@@ -1,0 +1,216 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 362" width="1200" height="362" role="img" aria-label="KinShield 3-Layer AI Anti-Scam Architecture — Xuân An Toàn">
+  <defs>
+    <linearGradient id="archTetBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFDF8"/>
+      <stop offset="50%" stop-color="#FFF7F9"/>
+      <stop offset="100%" stop-color="#FFF9EB"/>
+    </linearGradient>
+    <linearGradient id="archTetBorder" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#E11D48" stop-opacity="0.72"/>
+      <stop offset="50%" stop-color="#F59E0B" stop-opacity="0.82"/>
+      <stop offset="100%" stop-color="#10B981" stop-opacity="0.72"/>
+    </linearGradient>
+    <linearGradient id="card1Tet" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFF0F5"/>
+      <stop offset="100%" stop-color="#FFFFFF"/>
+    </linearGradient>
+    <linearGradient id="card2Tet" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFBEB"/>
+      <stop offset="100%" stop-color="#FFFFFF"/>
+    </linearGradient>
+    <linearGradient id="card3Tet" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ECFDF5"/>
+      <stop offset="100%" stop-color="#FFFFFF"/>
+    </linearGradient>
+    <linearGradient id="laserRuby" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#E11D48" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#E11D48" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#E11D48" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="archTetClip">
+      <rect x="2" y="2" width="1196" height="358" rx="22"/>
+    </clipPath>
+
+    <g id="archMai">
+      <ellipse cx="0" cy="-4.5" rx="2.6" ry="4" fill="#FACC15"/>
+      <ellipse cx="4.3" cy="-1.4" rx="2.6" ry="4" fill="#FDE047" transform="rotate(72 4.3 -1.4)"/>
+      <ellipse cx="2.7" cy="3.6" rx="2.6" ry="4" fill="#FACC15" transform="rotate(144 2.7 3.6)"/>
+      <ellipse cx="-2.7" cy="3.6" rx="2.6" ry="4" fill="#FDE047" transform="rotate(216 -2.7 3.6)"/>
+      <ellipse cx="-4.3" cy="-1.4" rx="2.6" ry="4" fill="#FACC15" transform="rotate(288 -4.3 -1.4)"/>
+      <circle cx="0" cy="0" r="1.8" fill="#D97706"/>
+    </g>
+
+    <style>
+      .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', Arial, sans-serif; }
+      .mono { font-family: 'Cascadia Code', 'JetBrains Mono', Consolas, monospace; }
+
+      @keyframes flowDash {
+        from { stroke-dashoffset: 36; }
+        to { stroke-dashoffset: 0; }
+      }
+      @keyframes xrayMove {
+        0%, 100% { transform: translateY(0px); }
+        50% { transform: translateY(44px); }
+      }
+      @keyframes eq1 { 0%, 100% { transform: scaleY(0.3); } 50% { transform: scaleY(1); } }
+      @keyframes eq2 { 0%, 100% { transform: scaleY(0.85); } 50% { transform: scaleY(0.25); } }
+      @keyframes eq3 { 0%, 100% { transform: scaleY(0.45); } 50% { transform: scaleY(0.95); } }
+      @keyframes ringSpin {
+        from { transform: rotate(0deg); }
+        to { transform: rotate(360deg); }
+      }
+      @keyframes heartBeat {
+        0%, 100% { transform: scale(1); }
+        50% { transform: scale(1.12); }
+      }
+      @keyframes statusBlink {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.35; }
+      }
+
+      .connector { animation: flowDash 1.2s linear infinite; }
+      .xray-laser { animation: xrayMove 2.6s ease-in-out infinite; }
+      .eq-bar { transform-box: fill-box; transform-origin: center; }
+      .b1 { animation: eq1 0.9s ease-in-out infinite; }
+      .b2 { animation: eq2 0.75s ease-in-out infinite; }
+      .b3 { animation: eq3 1.05s ease-in-out infinite; }
+      .b4 { animation: eq1 0.68s ease-in-out 0.15s infinite; }
+      .b5 { animation: eq2 0.85s ease-in-out 0.25s infinite; }
+      .b6 { animation: eq3 0.72s ease-in-out 0.1s infinite; }
+      .b7 { animation: eq1 0.95s ease-in-out 0.3s infinite; }
+      .b8 { animation: eq2 0.8s ease-in-out 0.2s infinite; }
+      .b9 { animation: eq3 0.9s ease-in-out 0.05s infinite; }
+      .cosign-ring { animation: ringSpin 10s linear infinite; transform-origin: 902px 145px; }
+      .heart-core { animation: heartBeat 2s ease-in-out infinite; transform-origin: 902px 145px; }
+      .blink { animation: statusBlink 1.6s ease-in-out infinite; }
+    </style>
+  </defs>
+
+  <g clip-path="url(#archTetClip)">
+    <rect x="0" y="0" width="1200" height="362" fill="url(#archTetBg)"/>
+
+    <!-- Subtle Festive Corner Blossoms -->
+    <use href="#archMai" transform="translate(946, 38) scale(1.05)"/>
+    <use href="#archMai" transform="translate(924, 52) scale(0.75)"/>
+
+    <!-- Top Header Strip -->
+    <text x="32" y="38" class="mono" font-size="11.5" font-weight="800" fill="#BE123C" letter-spacing="1.5">DEFENSE-IN-DEPTH PIPELINE  ·  LÁ CHẮN XUÂN 3 LỚP</text>
+    <text x="32" y="61" class="sans" font-size="20.5" font-weight="900" fill="#3B0A20">Kiến trúc 3 Lớp Chống Lừa Đảo Trực Tuyến Thời Gian Thực</text>
+
+    <!-- Live Status Pill Top-Right -->
+    <rect x="974" y="24" width="196" height="32" rx="16" fill="#ECFDF5" stroke="#10B981" stroke-opacity="0.55" stroke-width="1.2"/>
+    <circle class="blink" cx="994" cy="40" r="4.2" fill="#10B981"/>
+    <text x="1007" y="44" class="mono" font-size="11" font-weight="800" fill="#047857">ZERO-TRUST · 3 LAYERS</text>
+
+    <!-- FLOWING CONNECTORS BETWEEN CARDS -->
+    <path d="M376 145 L424 145" stroke="#F43F5E" stroke-opacity="0.28" stroke-width="3" stroke-linecap="round"/>
+    <path d="M376 145 L424 145" stroke="#E11D48" stroke-width="3" stroke-dasharray="6 6" class="connector"/>
+    <polygon points="424,139 434,145 424,151" fill="#D97706"/>
+
+    <path d="M776 145 L824 145" stroke="#F59E0B" stroke-opacity="0.3" stroke-width="3" stroke-linecap="round"/>
+    <path d="M776 145 L824 145" stroke="#D97706" stroke-width="3" stroke-dasharray="6 6" class="connector"/>
+    <polygon points="824,139 834,145 824,151" fill="#059669"/>
+
+    <!-- ==================== CARD 1: LAYER 1 X-RAY ==================== -->
+    <g>
+      <rect x="28" y="84" width="348" height="252" rx="18" fill="url(#card1Tet)" stroke="#F472B6" stroke-opacity="0.65" stroke-width="1.5"/>
+
+      <!-- Animated X-Ray Mini Graphic Box -->
+      <rect x="48" y="104" width="112" height="80" rx="12" fill="#FFF7FA" stroke="#E11D48" stroke-opacity="0.35" stroke-width="1.2"/>
+      <path d="M58 120 L58 112 L66 112 M142 112 L150 112 L150 120 M58 168 L58 176 L66 176 M142 176 L150 176 L150 168" fill="none" stroke="#D82D8B" stroke-width="1.8"/>
+      <rect x="74" y="122" width="18" height="18" rx="2" fill="none" stroke="#BE123C" stroke-width="2"/>
+      <rect x="79" y="127" width="8" height="8" fill="#BE123C"/>
+      <rect x="102" y="124" width="32" height="4" rx="2" fill="#9F1239" opacity="0.55"/>
+      <rect x="102" y="133" width="24" height="4" rx="2" fill="#9F1239" opacity="0.3"/>
+      <rect x="74" y="148" width="60" height="4" rx="2" fill="#D97706" opacity="0.6"/>
+      <rect x="74" y="157" width="42" height="4" rx="2" fill="#D82D8B" opacity="0.6"/>
+      <rect class="xray-laser" x="54" y="116" width="100" height="12" rx="4" fill="url(#laserRuby)"/>
+
+      <!-- Title & Eyebrow -->
+      <text x="174" y="124" class="mono" font-size="11" font-weight="800" fill="#BE123C">LAYER 01 · PRE-SCAM</text>
+      <text x="174" y="148" class="sans" font-size="18.5" font-weight="900" fill="#3B0A20">Soi 1 chạm</text>
+      <text x="174" y="170" class="sans" font-size="18.5" font-weight="800" fill="#D82D8B">X-Ray Forensics</text>
+
+      <!-- Bullet Items -->
+      <circle cx="54" cy="210" r="3.2" fill="#E11D48"/>
+      <text x="66" y="214" class="sans" font-size="12.3" font-weight="600" fill="#4A152C">Pháp y ảnh ELA soi vết sửa Bill chuyển khoản</text>
+      <circle cx="54" cy="234" r="3.2" fill="#E11D48"/>
+      <text x="66" y="238" class="sans" font-size="12.3" font-weight="600" fill="#4A152C">Giải mã EMVCo VietQR bóc STK thật bị tráo</text>
+      <circle cx="54" cy="258" r="3.2" fill="#E11D48"/>
+      <text x="66" y="262" class="sans" font-size="12.3" font-weight="600" fill="#4A152C">Chặn tên miền Phishing &amp; tệp .APK độc hại</text>
+
+      <!-- Bottom Role Tag -->
+      <rect x="48" y="284" width="308" height="34" rx="10" fill="#FFE4EC" stroke="#E11D48" stroke-opacity="0.4" stroke-width="1.2"/>
+      <text x="202" y="305" text-anchor="middle" class="mono" font-size="11.2" font-weight="800" fill="#9F1239">ZALO · BILL ELA · VIETQR · URL · .APK</text>
+    </g>
+
+    <!-- ==================== CARD 2: LAYER 2 VOICE GUARDIAN ==================== -->
+    <g>
+      <rect x="434" y="84" width="342" height="252" rx="18" fill="url(#card2Tet)" stroke="#F59E0B" stroke-opacity="0.65" stroke-width="1.5"/>
+
+      <!-- Animated Voice Equalizer Box -->
+      <rect x="454" y="104" width="112" height="80" rx="12" fill="#FFFDF5" stroke="#D97706" stroke-opacity="0.38" stroke-width="1.2"/>
+      <g>
+        <rect class="eq-bar b1" x="468" y="124" width="5" height="40" rx="2.5" fill="#E11D48"/>
+        <rect class="eq-bar b2" x="478" y="116" width="5" height="56" rx="2.5" fill="#F43F5E"/>
+        <rect class="eq-bar b3" x="488" y="120" width="5" height="48" rx="2.5" fill="#F59E0B"/>
+        <rect class="eq-bar b4" x="498" y="112" width="5" height="64" rx="2.5" fill="#D97706"/>
+        <rect class="eq-bar b5" x="508" y="118" width="5" height="52" rx="2.5" fill="#D82D8B"/>
+        <rect class="eq-bar b6" x="518" y="114" width="5" height="60" rx="2.5" fill="#F59E0B"/>
+        <rect class="eq-bar b7" x="528" y="120" width="5" height="48" rx="2.5" fill="#F43F5E"/>
+        <rect class="eq-bar b8" x="538" y="116" width="5" height="56" rx="2.5" fill="#E11D48"/>
+        <rect class="eq-bar b9" x="548" y="124" width="5" height="40" rx="2.5" fill="#D97706"/>
+      </g>
+
+      <!-- Title & Eyebrow -->
+      <text x="580" y="124" class="mono" font-size="11" font-weight="800" fill="#B45309">LAYER 02 · IN-CALL</text>
+      <text x="580" y="148" class="sans" font-size="18.5" font-weight="900" fill="#3B0A20">Can thiệp giọng</text>
+      <text x="580" y="170" class="sans" font-size="18.5" font-weight="800" fill="#D97706">Voice Guardian</text>
+
+      <!-- Bullet Items -->
+      <circle cx="460" cy="210" r="3.2" fill="#D97706"/>
+      <text x="472" y="214" class="sans" font-size="12.3" font-weight="600" fill="#4A152C">Bắt bài 6 Vector Cialdini &amp; Kill-Chain tâm lý</text>
+      <circle cx="460" cy="234" r="3.2" fill="#D97706"/>
+      <text x="472" y="238" class="sans" font-size="12.3" font-weight="600" fill="#4A152C">Hiểu đa lượt hội thoại, tiếng lóng &amp; STT</text>
+      <circle cx="460" cy="258" r="3.2" fill="#D97706"/>
+      <text x="472" y="262" class="sans" font-size="12.3" font-weight="600" fill="#4A152C">Phát giọng Việt ấm áp (Edge-TTS) nhắc cúp máy</text>
+
+      <!-- Bottom Role Tag -->
+      <rect x="454" y="284" width="302" height="34" rx="10" fill="#FEF3C7" stroke="#D97706" stroke-opacity="0.45" stroke-width="1.2"/>
+      <text x="605" y="305" text-anchor="middle" class="mono" font-size="11.2" font-weight="800" fill="#92400E">CIALDINI 6-VECTOR · EDGE-TTS VOICE</text>
+    </g>
+
+    <!-- ==================== CARD 3: LAYER 3 FAMILY CO-SIGN ==================== -->
+    <g>
+      <rect x="834" y="84" width="338" height="252" rx="18" fill="url(#card3Tet)" stroke="#10B981" stroke-opacity="0.65" stroke-width="1.5"/>
+
+      <!-- Animated 180s Co-Sign Shield Timer Box -->
+      <rect x="854" y="104" width="96" height="80" rx="12" fill="#F0FDF4" stroke="#10B981" stroke-opacity="0.4" stroke-width="1.2"/>
+      <circle cx="902" cy="145" r="28" fill="none" stroke="#D1FAE5" stroke-width="4.5"/>
+      <circle class="cosign-ring" cx="902" cy="145" r="28" fill="none" stroke="#059669" stroke-width="4.5" stroke-dasharray="112 64" stroke-linecap="round"/>
+      <g class="heart-core">
+        <path d="M902 129 L916 136 L916 147 C916 156 910 163 902 166 C894 163 888 156 888 147 L888 136 Z" fill="#10B981" fill-opacity="0.2" stroke="#059669" stroke-width="1.6"/>
+        <text x="902" y="150" text-anchor="middle" class="mono" font-size="10.5" font-weight="800" fill="#065F46">180s</text>
+      </g>
+
+      <!-- Title & Eyebrow -->
+      <text x="964" y="124" class="mono" font-size="11" font-weight="800" fill="#047857">LAYER 03 · FAIL-SAFE</text>
+      <text x="964" y="148" class="sans" font-size="18.5" font-weight="900" fill="#3B0A20">Đồng duyệt 180s</text>
+      <text x="964" y="170" class="sans" font-size="18.5" font-weight="800" fill="#059669">Family Co-Sign</text>
+
+      <!-- Bullet Items -->
+      <circle cx="860" cy="210" r="3.2" fill="#059669"/>
+      <text x="872" y="214" class="sans" font-size="12.3" font-weight="600" fill="#4A152C">Đóng băng giao dịch lớn tới STK lạ 180 giây</text>
+      <circle cx="860" cy="234" r="3.2" fill="#059669"/>
+      <text x="872" y="238" class="sans" font-size="12.3" font-weight="600" fill="#4A152C">Gửi thẻ SOS qua Socket.IO (ẩn nội dung riêng)</text>
+      <circle cx="860" cy="258" r="3.2" fill="#059669"/>
+      <text x="872" y="262" class="sans" font-size="12.3" font-weight="600" fill="#4A152C">Con bấm Chặn từ xa · Quá 180s tự hủy an toàn</text>
+
+      <!-- Bottom Metric Pill -->
+      <rect x="854" y="284" width="298" height="34" rx="10" fill="#D1FAE5" stroke="#059669" stroke-opacity="0.45" stroke-width="1.2"/>
+      <text x="1003" y="305" text-anchor="middle" class="mono" font-size="11.5" font-weight="800" fill="#065F46">PRIVACY-FIRST · AUTO-CANCEL LOCK</text>
+    </g>
+  </g>
+
+  <rect x="2" y="2" width="1196" height="358" rx="22" fill="none" stroke="url(#archTetBorder)" stroke-width="2"/>
+</svg>
