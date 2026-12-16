@@ -26,7 +26,7 @@
       </a>
       <br/><br/>
       <a href="https://github.com/DaoNgocAnh25092004"><b>Đào Ngọc Anh</b></a><br/>
-      <sub>Backend Core &amp; Mobile · <a href="https://github.com/IUH-Kinshield/.github/blob/main/TD26-AQSHVD-1.pdf">PDF gốc</a></sub>
+      <sub>DEVELOPER · <a href="https://github.com/IUH-Kinshield/.github/blob/main/TD26-AQSHVD-1.pdf">PDF gốc</a></sub>
     </td>
     <td align="center" width="33.33%">
       <a href="https://github.com/IUH-Kinshield/.github/blob/main/TD26-AQSHVD-2.pdf" title="Xem PDF gốc — TD26-AQSHVD-2">
@@ -34,7 +34,7 @@
       </a>
       <br/><br/>
       <a href="https://github.com/HuynhDucPhu2502"><b>Huỳnh Đức Phú</b></a><br/>
-      <sub>AI &amp; Full-Stack · <a href="https://github.com/IUH-Kinshield/.github/blob/main/TD26-AQSHVD-2.pdf">PDF gốc</a></sub>
+      <sub>DEVELOPER · <a href="https://github.com/IUH-Kinshield/.github/blob/main/TD26-AQSHVD-2.pdf">PDF gốc</a></sub>
     </td>
     <td align="center" width="33.33%">
       <a href="https://github.com/IUH-Kinshield/.github/blob/main/TD26-AQSHVD-3.pdf" title="Xem PDF gốc — TD26-AQSHVD-3">
@@ -42,7 +42,7 @@
       </a>
       <br/><br/>
       <a href="https://github.com/trgcghai"><b>Trương Công Hải</b></a><br/>
-      <sub>Mobile, Web &amp; Media · <a href="https://github.com/IUH-Kinshield/.github/blob/main/TD26-AQSHVD-3.pdf">PDF gốc</a></sub>
+      <sub>DEVELOPER · <a href="https://github.com/IUH-Kinshield/.github/blob/main/TD26-AQSHVD-3.pdf">PDF gốc</a></sub>
     </td>
   </tr>
 </table>
