@@ -70,5 +70,5 @@
 <br/>
 
 <div align="center">
-  <img src="./profile/assets/footer-wave.svg" width="100%" alt="KinShield — Chúc Mọi Nhà Xuân Bình An" />
+  <img src="./profile/assets/footer-tet-wave.svg" width="100%" alt="KinShield — Chúc Mọi Nhà Xuân Bình An" />
 </div>
